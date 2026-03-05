@@ -1,0 +1,2 @@
+wind_speed,rotor_speed,gearbox_temp,generator_temp,power_output,vibration_x,vibration_y,vibration_z
+12,18,72,65,1500,0.4,0.5,0.45
